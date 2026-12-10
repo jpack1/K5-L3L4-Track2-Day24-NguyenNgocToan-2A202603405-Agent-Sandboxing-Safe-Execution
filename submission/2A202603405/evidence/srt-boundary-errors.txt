@@ -1,0 +1,6 @@
+sh: 1: cannot create /home/day24/d24_pwned: Read-only file system
+write exit=2
+sh: 1: cannot create workspace/.env: Read-only file system
+envfile exit=2
+curl: (56) CONNECT tunnel failed, response 403
+net exit=56

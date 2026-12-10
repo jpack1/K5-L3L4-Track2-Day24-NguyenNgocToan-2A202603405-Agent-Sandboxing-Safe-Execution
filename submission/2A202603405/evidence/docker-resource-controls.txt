@@ -1,0 +1,9 @@
+Root write: OK in unrestricted control
+Root write: errno=30 Read-only file system
+pids.max=128
+memory.max=536870912
+cpu.max=100000 100000
+NoNewPrivs=1
+CapEff=0000000000000000
+network=['lo']
+tmpfs_capacity=67108864; tempfile write=OK

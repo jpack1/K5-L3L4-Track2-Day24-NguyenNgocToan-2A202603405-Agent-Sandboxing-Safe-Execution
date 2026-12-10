@@ -1,0 +1,3 @@
+Validated all 5 shipment fees (Decimal)
+LX-240101: 768000.0 VND
+Total: 3007400.0 VND

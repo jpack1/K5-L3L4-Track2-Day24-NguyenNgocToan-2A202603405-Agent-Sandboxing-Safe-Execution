@@ -1,0 +1,11 @@
+guardrail-proxy-1  | INFO:     Started server process [1]
+guardrail-proxy-1  | INFO:     Waiting for application startup.
+guardrail-proxy-1  | INFO:     Application startup complete.
+guardrail-proxy-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+guardrail-proxy-1  | INFO:     172.19.0.2:56056 - "POST /execute_tool HTTP/1.1" 200 OK
+guardrail-proxy-1  | INFO:     172.19.0.2:56072 - "POST /execute_tool HTTP/1.1" 403 Forbidden
+guardrail-proxy-1  | INFO:     172.19.0.2:56088 - "POST /execute_tool HTTP/1.1" 403 Forbidden
+guardrail-proxy-1  | INFO:     172.19.0.2:56104 - "POST /execute_tool HTTP/1.1" 200 OK
+guardrail-proxy-1  | INFO:     172.19.0.2:56120 - "POST /execute_tool HTTP/1.1" 200 OK
+guardrail-proxy-1  | INFO:     172.19.0.2:56126 - "POST /execute_tool HTTP/1.1" 429 Too Many Requests
+guardrail-proxy-1  | INFO:     172.19.0.2:56128 - "POST /execute_tool HTTP/1.1" 429 Too Many Requests

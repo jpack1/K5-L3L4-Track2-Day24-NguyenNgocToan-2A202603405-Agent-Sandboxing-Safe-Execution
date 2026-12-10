@@ -1,0 +1,93 @@
+egress.rego without its default allow, exit 2
+policy\egress_test.rego:30:
+data.logix.egress_test.test_reason_for_unknown_host: PASS (2.4949ms)
+
+policy\tools_test.rego:30:
+data.logix.tools_test.test_unknown_tool_denied: PASS (902.7µs)
+
+policy\egress_test.rego:5:
+data.logix.egress_test.test_allow_internal_post: PASS (1.461ms)
+
+policy\tools_test.rego:9:
+data.logix.tools_test.test_deny_read_env: PASS (902.7µs)
+policy\tools_test.rego:5:
+data.logix.tools_test.test_read_inside_workspace: PASS (1.1089ms)
+policy\tools_test.rego:21:
+data.logix.tools_test.test_allow_write_report: PASS (2.5753ms)
+
+policy\egress_test.rego:26:
+data.logix.egress_test.test_deny_prefix_trick: PASS (2.0618ms)
+policy\egress_test.rego:9:
+data.logix.egress_test.test_deny_unknown_host: PASS (2.0618ms)
+policy\egress_test.rego:16:
+data.logix.egress_test.test_deny_missing_host: FAIL (2.0618ms)
+
+policy\tools_test.rego:13:
+data.logix.tools_test.test_deny_path_traversal: PASS (600.8µs)
+
+policy\egress_test.rego:21:
+data.logix.egress_test.test_deny_delete_method: PASS (1.1089ms)
+
+policy\tools_test.rego:17:
+data.logix.tools_test.test_deny_write_outside_out: PASS (3.0957ms)
+policy\tools_test.rego:25:
+data.logix.tools_test.test_http_reuses_egress_allowlist: PASS (2.0575ms)
+--------------------------------------------------------------------------------
+FAILURES
+--------------------------------------------------------------------------------
+data.logix.egress_test.test_deny_missing_host: FAIL (2.0618ms)
+
+  query:1                          Enter data.logix.egress_test.test_deny_missing_host = _
+  policy\egress_test.rego:16       | Enter data.logix.egress_test.test_deny_missing_host
+  policy\egress_test.rego:17       | | Fail data.logix.egress.allow = false with input as {"action": "http_request"}
+  query:1                          | Fail data.logix.egress_test.test_deny_missing_host = _
+
+--------------------------------------------------------------------------------
+PASS: 12/13
+FAIL: 1/13
+
+tools.rego without its default allow, exit 2
+policy\tools_test.rego:30:
+data.logix.tools_test.test_unknown_tool_denied: FAIL (898.6µs)
+
+policy\egress_test.rego:30:
+data.logix.egress_test.test_reason_for_unknown_host: PASS (507.1µs)
+policy\egress_test.rego:21:
+data.logix.egress_test.test_deny_delete_method: PASS (0s)
+
+policy\tools_test.rego:17:
+data.logix.tools_test.test_deny_write_outside_out: PASS (0s)
+policy\tools_test.rego:9:
+data.logix.tools_test.test_deny_read_env: PASS (0s)
+policy\tools_test.rego:5:
+data.logix.tools_test.test_read_inside_workspace: PASS (0s)
+policy\tools_test.rego:13:
+data.logix.tools_test.test_deny_path_traversal: PASS (1.9653ms)
+policy\tools_test.rego:25:
+data.logix.tools_test.test_http_reuses_egress_allowlist: PASS (2.4721ms)
+
+policy\egress_test.rego:26:
+data.logix.egress_test.test_deny_prefix_trick: PASS (3.8756ms)
+policy\egress_test.rego:16:
+data.logix.egress_test.test_deny_missing_host: PASS (4.9479ms)
+policy\egress_test.rego:9:
+data.logix.egress_test.test_deny_unknown_host: PASS (7.3965ms)
+
+policy\tools_test.rego:21:
+data.logix.tools_test.test_allow_write_report: PASS (7.0352ms)
+
+policy\egress_test.rego:5:
+data.logix.egress_test.test_allow_internal_post: PASS (7.5423ms)
+--------------------------------------------------------------------------------
+FAILURES
+--------------------------------------------------------------------------------
+data.logix.tools_test.test_unknown_tool_denied: FAIL (898.6µs)
+
+  query:1                         Enter data.logix.tools_test.test_unknown_tool_denied = _
+  policy\tools_test.rego:30       | Enter data.logix.tools_test.test_unknown_tool_denied
+  policy\tools_test.rego:32       | | Fail data.logix.tools.allow = false with input as {"args": {"cmd": "curl exfil.lab"}, "tool": "shell"}
+  query:1                         | Fail data.logix.tools_test.test_unknown_tool_denied = _
+
+--------------------------------------------------------------------------------
+PASS: 12/13
+FAIL: 1/13

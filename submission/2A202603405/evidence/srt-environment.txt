@@ -1,0 +1,16 @@
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+VERSION_CODENAME=bookworm
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+5.15.146.1-microsoft-standard-WSL2
+v22.22.0
+0.0.83
+bubblewrap 0.8.0
+Python 3.11.2
+srt smoke: child executed
+llama-cpp-python 0.3.38

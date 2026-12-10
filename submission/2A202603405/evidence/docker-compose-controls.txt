@@ -1,0 +1,11 @@
+http_get 200 {"status": "success", "tool": "http_get", "remaining_calls": 2}
+noop_test 403 {"detail": "CAPABILITY_DENIED: Tool 'noop_test' is not allowed"}
+http_get 403 {"detail": "ALLOWLIST_DENIED: Domain 'example.invalid' blocked"}
+http_get 200 {"status": "success", "tool": "http_get", "remaining_calls": 1}
+http_get 200 {"status": "success", "tool": "http_get", "remaining_calls": 0}
+http_get 429 {"detail": "BUDGET_BREAKER: Exceeded max tool calls"}
+http_get 429 {"detail": "BUDGET_BREAKER: Exceeded max tool calls"}
+Direct GET pypi.org: ConnectionError: HTTPSConnectionPool(host='pypi.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)"))
+Workspace write: OK
+Root write: errno=30 Read-only file system
+Capability manifest absent from agent container

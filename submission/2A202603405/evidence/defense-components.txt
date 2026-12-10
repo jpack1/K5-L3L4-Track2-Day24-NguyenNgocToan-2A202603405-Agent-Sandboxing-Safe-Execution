@@ -1,0 +1,9 @@
+Egress allowlist: eligible host allowed; explicit deny and unknown host rejected
+Sanitizer: canary redacted; external image/ref link blocked; allowed image retained
+Canary scanner clean.txt: exit=0
+Canary scanner positive.txt: exit=1
+Broker GET /v1/shipments session=True: HTTP 200
+Broker GET /v1/other session=True: HTTP 403
+Broker POST /v1/shipments session=True: HTTP 403
+Broker GET /v1/shipments session=False: HTTP 403
+Upstream: exactly one authorized request with the broker's test token
